@@ -1,3 +1,3 @@
-# template-crm
+# template-user-management
 
-Template repository for the crm use case.
+Template repository for the user-management use case.
